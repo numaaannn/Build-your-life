@@ -1,0 +1,12 @@
+export type PillarId=string;
+export type Pillar={id:PillarId;name:string;subtitle:string;icon:string;color:string;enabled?:boolean};
+export type PillarActivity={id:string;pillar:PillarId;category:string;title:string;active:boolean;schedule:'daily'|'weekly';dayOfWeek?:number;order:number;};
+export type RoutineBlock={id:string;start:string;end:string;title:string;detail:string;pillar:PillarId|'personal';days:number[];enabled:boolean;reminderEnabled?:boolean;reminderMinutes?:number};
+export type Task={id:string;title:string;category:PillarId|'personal';due:string;time?:string;priority:'HIGH'|'MEDIUM'|'LOW';done:boolean;completedAt?:string;repeat?:'never'|'daily'|'weekdays'|'weekends'|'weekly'|'monthly'|'custom';repeatDays?:number[];};
+export type FocusSession={id:string;date:string;minutes:number;category:PillarId};
+export type DailyRecord={date:string;completed:PillarId[];mission:string;missionDone:boolean;review:Record<string,string>;tasksDone:number;habitCompletions?:string[];routineCompleted?:string[];pillarCompletions?:Record<string,boolean>;};
+export type Goal={id:string;title:string;description:string;timeframe:string;category:string;deadline:string;progress:number;notes:string;done:boolean;}
+export type Habit={id:string;name:string;description:string;frequency:string;category:string;target:number;unit:string;enabled:boolean;reminder:string;reminderEnabled?:boolean;reminderTime?:string;reminderDays?:number[];}
+export type DashboardWidget='rightNow'|'mission'|'progress'|'pillars'|'focus'|'mantra'|'recovery'|'tasks'|'career'|'weekly'|'goals'|'habits';
+export type Reminder={id:string;title:string;label:string;time:string;enabled:boolean;days:number[]};
+export type AppData={name:string;wakeTime:string;sleepTime:string;windDownTime:string;customFocusDuration:number;dark:boolean;accent:string;timeFormat:'12h'|'24h';weekStart:number;personalStatement:string;subtitle:string;neverMissTwice:boolean;neverMissPhrase:string;notifications:boolean;weekendNotifications:boolean;metrics:string[];pillars:Pillar[];pillarActivities:PillarActivity[];reminders:Reminder[];routine:RoutineBlock[];routineDefaultsVersion?:number;vision:string[];rules:string[];tasks:Task[];goals:Goal[];habits:Habit[];widgets:DashboardWidget[];hiddenWidgets:DashboardWidget[];records:Record<string,DailyRecord>;sessions:FocusSession[];onboarded:boolean;};

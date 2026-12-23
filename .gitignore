@@ -1,0 +1,7 @@
+node_modules/
+.npm-cache/
+.expo/
+.expo-home/
+.expo-export/
+dist/
+*.log

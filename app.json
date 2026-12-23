@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Daily Life Tracking",
+    "slug": "daily-life-tracking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-notifications",
+      "expo-status-bar"
+    ],
+    "android": {
+      "package": "com.numaan.dailylifetracking"
+    },
+    "ios": {
+      "bundleIdentifier": "com.numaan.dailylifetracking"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9f625d86-4b20-447e-aa0f-ba12c6c017b0"
+      }
+    }
+  }
+}
